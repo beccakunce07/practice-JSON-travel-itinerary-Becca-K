@@ -1,0 +1,66 @@
+
+{
+    "tripName": "Southern Hemisphere Tour Carole Stanley",
+    "traveler": 
+    {
+        "travelerName": "Carole Stanley",  
+        "contact":
+
+        {
+            "phoneNumber": 5839182934, 
+            "email": "stanleyOnMars1225@marsEmail.com"
+        }, 
+
+        "destinations": 
+        [
+            {
+                "location": "Antaracitca",
+                "arrivalDate": 2028-03-10,
+                "departureDate": 2028-06-18,
+                "activities": 
+                [
+                    {
+                        "activityTitle": "Wildlife Watching",
+                        "activityDate": 2028-03-12,
+                        "activityTime": "7:00 AM" 
+                    },
+                    {
+                        "activityTitle": "Science Exploration Expedition",
+                        "activityDate": 2028-03-16,
+                        "activityTime": "11:00 AM" 
+                    },
+                    {
+                        "activityTitle": "Polar Plunge",
+                        "activityDate": 2028-05-21,
+                        "activityTime": "11:00 AM" 
+                    }
+                ]
+
+             } ,
+              {
+                "location": "Argentina",
+                "arrivalDate": 2028-06-20,
+                "departureDate": 2028-09-30,
+                "activities": 
+                [
+                    {
+                        "activityTitle": "Hike Iguasu Falls",
+                        "activityDate": 2028-06-23,
+                        "activityTime": "9:00 AM" 
+                    },
+                    {
+                        "activityTitle": "Jungle Safari Tour",
+                        "activityDate": 2028-07-18,
+                        "activityTime": "12:00 PM" 
+                    },
+                    {
+                        "activityTitle": "Rainforest ZIplining and Skydiving",
+                        "activityDate": 2028-09-03,
+                        "activityTime": "11:00 AM" 
+                    }
+                ]
+
+             } 
+         ]
+    }
+}
