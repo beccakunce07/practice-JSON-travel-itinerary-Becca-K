@@ -15,23 +15,62 @@
         [
             {
                 "location": "Antaracitca",
-                "arrivalDate": 2028-03-10,
-                "departureDate": 2028-06-18,
-                "activities": 
+                "arrivalDate": "2028-03-10",
+                "departureDate": "2028-06-18",
+                "transportation": 
+                {
+                    "mode": ["plane", "ship"],
+                    "cost": 4500
+                },
+                "activities":  
                 [
                     {
                         "activityTitle": "Wildlife Watching",
-                        "activityDate": 2028-03-12,
+                        "activityDate": "2028-03-12",
                         "activityTime": "7:00 AM" 
                     },
                     {
                         "activityTitle": "Science Exploration Expedition",
-                        "activityDate": 2028-03-16,
+                        "activityDate": "2028-03-16",
                         "activityTime": "11:00 AM" 
                     },
                     {
                         "activityTitle": "Polar Plunge",
-                        "activityDate": 2028-05-21,
+                        "activityDate": "2028-05-21",
+                        "activityTime": "11:00 AM" 
+                    }
+                ]
+
+             } ,
+             {
+                "location": "Ireland",
+                "arrivalDate": "2027-01-15",
+                "departureDate": "2027-01-25",
+                 "transportation": {
+                    "mode": ["plane", "ship"],
+                    "cost": 2500
+                 },
+                "activities":
+                    [
+                    {
+                        "transportation": {
+                            "mode": ["plane", "ship"],
+                            "cost": 2500
+                        }
+                    },
+                    {
+                        "activityTitle": "driving the Wild Atlantic way",
+                        "activityDate": "2027-01-16",
+                        "activityTime": "7:00 AM" 
+                    },
+                    {
+                        "activityTitle": "kissing the blarney stone",
+                        "activityDate": "2027-01-16",
+                        "activityTime": "11:00 AM" 
+                    },
+                    {
+                        "activityTitle": "Polar Plunge",
+                        "activityDate": "2027-01-17",
                         "activityTime": "11:00 AM" 
                     }
                 ]
@@ -39,23 +78,33 @@
              } ,
               {
                 "location": "Argentina",
-                "arrivalDate": 2028-06-20,
-                "departureDate": 2028-09-30,
+                "arrivalDate": "2028-06-20",
+                "departureDate": "2028-09-30",
+                        "transportation": {
+                        "mode": ["plane", "ship"],
+                         "cost": 1000
+                    },
                 "activities": 
-                [
+                    [
+                    {
+                        "transportation": {
+                            "mode": ["plane", "ship"],
+                            "cost": 1000
+                        }
+                    },
                     {
                         "activityTitle": "Hike Iguasu Falls",
-                        "activityDate": 2028-06-23,
+                        "activityDate": "2028-06-23",
                         "activityTime": "9:00 AM" 
                     },
                     {
                         "activityTitle": "Jungle Safari Tour",
-                        "activityDate": 2028-07-18,
+                        "activityDate": "2028-07-18",
                         "activityTime": "12:00 PM" 
                     },
                     {
                         "activityTitle": "Rainforest ZIplining and Skydiving",
-                        "activityDate": 2028-09-03,
+                        "activityDate": "2028-09-03",
                         "activityTime": "11:00 AM" 
                     }
                 ]
